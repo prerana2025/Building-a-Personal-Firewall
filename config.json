@@ -1,0 +1,11 @@
+{
+  "mode": "enforce",
+  "logfile": "/var/log/personal_firewall.log",
+  "blocked_ips": ["203.0.113.5", "198.51.100.10"],
+  "allowed_ips": ["127.0.0.1", "192.168.1.1"],
+  "blocked_ports": [23, 445],
+  "allow_ports": [22, 80, 443],
+  "block_tcp": true,
+  "block_udp": false,
+  "verbose": true
+}
